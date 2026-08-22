@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tetris</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="game-container">
+    <h1 class="title">TETRIS</h1>
+
+    <div class="game-area">
+      <div id="board" aria-label="게임 보드"></div>
+
+      <aside class="panel">
+        <div class="panel__block">
+          <span class="panel__label">SCORE</span>
+          <div id="score" class="panel__value">0</div>
+        </div>
+
+        <div class="panel__block">
+          <span class="panel__label">LINES</span>
+          <div id="lines" class="panel__value">0</div>
+        </div>
+
+        <div class="panel__block controls">
+          <span class="panel__label">CONTROLS</span>
+          <ul class="controls__list">
+            <li><kbd>←</kbd><kbd>→</kbd> 이동</li>
+            <li><kbd>↓</kbd> 소프트 드롭</li>
+            <li><kbd>↑</kbd> 회전</li>
+            <li><kbd>Space</kbd> 하드 드롭</li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+
+    <div id="game-over-overlay" class="overlay hidden">
+      <div class="overlay__box">
+        <p class="overlay__title">GAME OVER</p>
+        <p class="overlay__score">Score: <span id="final-score">0</span></p>
+        <button id="restart-btn" type="button">Restart</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
